@@ -1,2 +1,0 @@
-[console_scripts]
-repo-fix-agent = repo_fix_agent.cli:main
