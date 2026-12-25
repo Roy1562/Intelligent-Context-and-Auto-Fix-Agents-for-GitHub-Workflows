@@ -1,0 +1,2 @@
+# Intelligent-Context-and-Auto-Fix-Agents-for-GitHub-Workflows
+Establish an AI agent (or a small team of agents) scoped to one or more GitHub repositories. Rather than simply generating code modifications based on the current issue description, the agent first deeply analyzes the repository's historical context. It then produces a draft fix—complete with thorough explanations—and performs preliminary verificat
